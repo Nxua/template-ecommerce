@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVRA Store — Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="banner-strip">
+  <span class="bs-item">🚚 Free shipping on orders over R800</span>
+  <span class="bs-item">⚡ Same-day dispatch before 2pm</span>
+</div>
+
+<nav>
+  <a href="index.html" class="nav-logo">NV<span>RA</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html" class="active">Shop</a></li>
+    <li><a href="product.html">New Arrivals</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="cart.html" class="nav-cart">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <span class="cart-badge">3</span>
+    </a>
+    <a href="shop.html" class="nav-cta">Shop Now</a>
+  </div>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="section-label">All Products</div>
+    <h1>Find your <span>next favourite.</span></h1>
+    <p>173 products across 5 categories. Free shipping on orders over R800.</p>
+  </div>
+</div>
+
+<section style="background:var(--bg)">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Audio</button>
+      <button class="filter-btn">Wearables</button>
+      <button class="filter-btn">Laptop Gear</button>
+      <button class="filter-btn">Bags & Cases</button>
+      <button class="filter-btn">Charging</button>
+      <button class="filter-btn" style="margin-left:auto;">🔥 On Sale</button>
+    </div>
+    <div class="product-grid">
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">🎧<span class="pc-badge">Best Seller</span></div><div class="pc-body"><div class="pc-category">Audio</div><div class="pc-name">ProAudio X1 Wireless</div><div class="pc-price-row"><span class="pc-price">R1,299</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">⌚<span class="pc-badge sale">Sale</span></div><div class="pc-body"><div class="pc-category">Wearables</div><div class="pc-name">NV SmartWatch Pro</div><div class="pc-price-row"><span class="pc-price">R1,899</span><span class="pc-old">R2,499</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">💻</div><div class="pc-body"><div class="pc-category">Laptop Gear</div><div class="pc-name">UltraSlim Laptop Sleeve 15"</div><div class="pc-price-row"><span class="pc-price">R449</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">🔌<span class="pc-badge">New</span></div><div class="pc-body"><div class="pc-category">Charging</div><div class="pc-name">GaN 100W Multi-Port</div><div class="pc-price-row"><span class="pc-price">R699</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">🎒</div><div class="pc-body"><div class="pc-category">Bags</div><div class="pc-name">Urban Commuter Backpack</div><div class="pc-price-row"><span class="pc-price">R899</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">🎵<span class="pc-badge sale">Sale</span></div><div class="pc-body"><div class="pc-category">Audio</div><div class="pc-name">BassCore Earbuds Pro</div><div class="pc-price-row"><span class="pc-price">R549</span><span class="pc-old">R799</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">🖱️</div><div class="pc-body"><div class="pc-category">Laptop Gear</div><div class="pc-name">Wireless Ergonomic Mouse</div><div class="pc-price-row"><span class="pc-price">R349</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card" onclick="window.location='product.html'"><div class="pc-img">🔋</div><div class="pc-body"><div class="pc-category">Charging</div><div class="pc-name">20,000mAh Power Bank</div><div class="pc-price-row"><span class="pc-price">R499</span></div><button class="pc-add">Add to Cart</button></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="nav-logo" style="font-size:1.4rem;">NV<span style="color:var(--accent)">RA</span></div><p>Premium tech accessories for the modern professional.</p></div>
+    <div class="footer-col"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="product.html">New Arrivals</a></li></ul></div>
+    <div class="footer-col"><h4>Help</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Returns</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 NVRA Store.</span><span>Template by Sitelabs</span></div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVRA Store — ProAudio X1</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .product-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; max-width: 1200px; margin: 0 auto; padding: 8rem 5% 5rem; }
+    .pd-gallery { position: sticky; top: 80px; }
+    .pd-main-img { width: 100%; aspect-ratio: 1; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 8rem; margin-bottom: 1rem; }
+    .pd-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; }
+    .pd-thumb { aspect-ratio: 1; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; cursor: pointer; transition: border-color .2s; }
+    .pd-thumb:hover, .pd-thumb.active { border-color: var(--accent); }
+    .pd-breadcrumb { font-size: .78rem; color: var(--muted); margin-bottom: 1rem; }
+    .pd-breadcrumb a { color: var(--muted); transition: color .2s; }
+    .pd-breadcrumb a:hover { color: var(--accent); }
+    .pd-title { font-size: 2rem; font-weight: 900; color: var(--white); letter-spacing: -.5px; margin-bottom: .75rem; }
+    .pd-rating { display: flex; align-items: center; gap: .5rem; margin-bottom: 1rem; }
+    .pd-stars { color: #ffd700; font-size: .9rem; }
+    .pd-review-count { font-size: .82rem; color: var(--muted); }
+    .pd-price { font-size: 2.2rem; font-weight: 900; color: var(--accent); margin-bottom: 1.5rem; }
+    .pd-option-label { font-size: .82rem; font-weight: 700; color: var(--white); margin-bottom: .5rem; text-transform: uppercase; letter-spacing: .06em; }
+    .pd-variants { display: flex; gap: .5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+    .pd-var-btn { padding: .5rem 1rem; border: 1.5px solid var(--border); border-radius: 8px; font-size: .85rem; font-weight: 600; color: var(--muted); cursor: pointer; background: none; transition: all .2s; }
+    .pd-var-btn:hover, .pd-var-btn.active { border-color: var(--accent); color: var(--accent); background: rgba(0,212,255,.06); }
+    .pd-add-row { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+    .pd-qty { display: flex; align-items: center; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .pd-qty button { width: 40px; height: 52px; background: none; border: none; color: var(--text); font-size: 1.2rem; cursor: pointer; }
+    .pd-qty span { padding: 0 1rem; font-size: 1rem; font-weight: 700; color: var(--white); }
+    .pd-buy { flex: 1; padding: .85rem; background: var(--accent); color: var(--bg); border: none; border-radius: var(--radius); font-size: 1rem; font-weight: 800; cursor: pointer; transition: background .2s; }
+    .pd-buy:hover { background: #33ddff; }
+    .pd-trust-row { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .pd-trust-item { font-size: .78rem; color: var(--muted); display: flex; align-items: center; gap: .35rem; }
+    .pd-desc { color: var(--muted); font-size: .95rem; line-height: 1.7; margin-bottom: 1.5rem; }
+    .pd-spec-list { list-style: none; }
+    .pd-spec-list li { display: flex; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--border); font-size: .88rem; }
+    .pd-spec-list li span:first-child { width: 140px; flex-shrink: 0; color: var(--muted); font-weight: 600; }
+    @media (max-width: 768px) { .product-detail { grid-template-columns: 1fr; padding-top: 6rem; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">NV<span>RA</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="product.html" class="active">New Arrivals</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="cart.html" class="nav-cart">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <span class="cart-badge">3</span>
+    </a>
+    <a href="shop.html" class="nav-cta">Shop Now</a>
+  </div>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="product-detail">
+  <div class="pd-gallery">
+    <div class="pd-main-img">🎧</div>
+    <div class="pd-thumbs">
+      <div class="pd-thumb active">🎧</div>
+      <div class="pd-thumb">📦</div>
+      <div class="pd-thumb">🔋</div>
+      <div class="pd-thumb">🎵</div>
+    </div>
+  </div>
+  <div>
+    <div class="pd-breadcrumb"><a href="index.html">Home</a> / <a href="shop.html">Audio</a> / ProAudio X1</div>
+    <h1 class="pd-title">ProAudio X1 Wireless Headphones</h1>
+    <div class="pd-rating"><span class="pd-stars">★★★★★</span><span class="pd-review-count">4.9 · 847 reviews</span></div>
+    <div class="pd-price">R1,299</div>
+    <div class="pd-option-label">Colour</div>
+    <div class="pd-variants">
+      <button class="pd-var-btn active">Midnight Black</button>
+      <button class="pd-var-btn">Arctic White</button>
+      <button class="pd-var-btn">Slate Grey</button>
+    </div>
+    <div class="pd-add-row">
+      <div class="pd-qty">
+        <button onclick="this.nextElementSibling.textContent=Math.max(1,parseInt(this.nextElementSibling.textContent)-1)">−</button>
+        <span>1</span>
+        <button onclick="this.previousElementSibling.textContent=parseInt(this.previousElementSibling.textContent)+1">+</button>
+      </div>
+      <button class="pd-buy" onclick="window.location='cart.html'">Add to Cart</button>
+    </div>
+    <div class="pd-trust-row">
+      <span class="pd-trust-item">🚚 Free delivery on this order</span>
+      <span class="pd-trust-item">🔄 30-day free returns</span>
+      <span class="pd-trust-item">🔒 Secure payment</span>
+    </div>
+    <div style="margin-bottom:1rem; font-size:.9rem; font-weight:700; color:var(--white)">Description</div>
+    <p class="pd-desc">The ProAudio X1 delivers studio-quality sound in an ultra-lightweight design. Active noise cancellation, 40-hour battery life, and premium memory foam ear cushions make this the ultimate daily driver for focused professionals and audiophiles alike.</p>
+    <div style="margin-bottom:.75rem; font-size:.9rem; font-weight:700; color:var(--white)">Specifications</div>
+    <ul class="pd-spec-list">
+      <li><span>Driver Size</span><span>40mm Neodymium</span></li>
+      <li><span>Frequency Response</span><span>20Hz–20kHz</span></li>
+      <li><span>Battery Life</span><span>40 hours (ANC on)</span></li>
+      <li><span>Connectivity</span><span>Bluetooth 5.3, USB-C</span></li>
+      <li><span>Weight</span><span>248g</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- RELATED -->
+<section style="background:var(--surface); border-top:1px solid var(--border)">
+  <div class="container">
+    <h2 class="section-title" style="margin-bottom:2rem">You might also like</h2>
+    <div class="product-grid">
+      <div class="product-card"><div class="pc-img">🎵</div><div class="pc-body"><div class="pc-category">Audio</div><div class="pc-name">BassCore Earbuds Pro</div><div class="pc-price-row"><span class="pc-price">R549</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card"><div class="pc-img">🔌</div><div class="pc-body"><div class="pc-category">Charging</div><div class="pc-name">GaN 100W Charger</div><div class="pc-price-row"><span class="pc-price">R699</span></div><button class="pc-add">Add to Cart</button></div></div>
+      <div class="product-card"><div class="pc-img">🎒</div><div class="pc-body"><div class="pc-category">Bags</div><div class="pc-name">Urban Commuter Pack</div><div class="pc-price-row"><span class="pc-price">R899</span></div><button class="pc-add">Add to Cart</button></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="nav-logo" style="font-size:1.4rem;">NV<span style="color:var(--accent)">RA</span></div><p>Premium tech accessories for the modern professional.</p></div>
+    <div class="footer-col"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li></ul></div>
+    <div class="footer-col"><h4>Help</h4><ul><li><a href="contact.html">Contact Us</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 NVRA Store.</span><span>Template by Sitelabs</span></div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
